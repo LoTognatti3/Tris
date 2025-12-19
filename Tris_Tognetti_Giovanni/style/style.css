@@ -1,0 +1,17 @@
+#tabella {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  gap: 5px;
+  margin: 20px auto;
+  width: max-content;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  border: 1px solid black;
+  font-size: 2em;
+  text-align: center;
+  line-height: 60px;
+  cursor: pointer;
+}
